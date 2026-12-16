@@ -7,6 +7,8 @@ head:
       content: Telegram新建群组,Telegram创建群组,TG新建群组,TG创建群组,电报新建群组,电报创建群组
 ---
 
+新版客户端创建群组时可能可以跳过添加成员这一步（以应用内为准）；如果必须添加成员，可以先添加一个机器人：
+
 1. 复制一个Bot的用户名：`@keyworddel_bot`或`@UserMeta_Bot`或`@AntiServiceMessage_Bot`
 2. `新建群组`->粘贴刚复制的用户名
 

@@ -17,7 +17,7 @@ head:
 
 ## 步骤
 
-1. 首先，请先 [按照教程](./createrobot.html.html) 创建一个机器人。
+1. 首先，请先 [按照教程](./createrobot.html) 创建一个机器人。
 
 2. 私聊 [@LivegramBot](https://t.me/LivegramBot) ，并选择一个语言。
 

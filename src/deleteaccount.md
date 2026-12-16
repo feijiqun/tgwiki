@@ -11,6 +11,8 @@ head:
   
   用浏览器打开地址：[https://my.telegram.org/auth?to=deactivate](https://my.telegram.org/auth?to=deactivate)
   输入手机号码后，在 Telegram 客户端上确认或输入客户端上消息里的验证码。
+
+  部分客户端也可以在`设置`->`隐私与安全`中找到删除账号的入口，以应用内为准。
   
 * 自动删除账号：
 

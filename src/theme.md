@@ -4,7 +4,7 @@ description: Telegram客户端可以设置各式各样的主题。本文介绍�
 head:
   - - meta
     - name: keywords
-      content: Telegram主题,Telegram自定义主题,Telegram创建主题,Telegram切换主题,Telegram界面主题,TG主题,TG自定义主题,TG创建主题,TG切换主题,TG界面主题,电报助推,电报自定义主题,电报创建主题,电报切换主题,电报界面主题
+      content: Telegram主题,Telegram自定义主题,Telegram创建主题,Telegram切换主题,Telegram界面主题,TG主题,TG自定义主题,TG创建主题,TG切换主题,TG界面主题,电报主题,电报自定义主题,电报创建主题,电报切换主题,电报界面主题
 ---
 
 Telegram客户端可以设置各式各样的主题。
@@ -19,7 +19,7 @@ Telegram客户端可以设置各式各样的主题。
 
 ::: tip
 
-您可以在 `设置`->`外观`->`右上角三个点` 中创建并使用您自己的主题。
+您可以在 `设置`->`外观`->`右上角三个点` 中创建并使用您自己的主题（不同客户端和版本的菜单位置可能略有不同，以应用内显示为准）。
 
 :::
 

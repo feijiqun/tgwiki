@@ -9,7 +9,7 @@ head:
 
 ## Telegram Desktop
 
-Telegram Desktop默认并没有勾选"使用系统代理"， 所以很多人觉得需要开全局才能用， 其实不然， 可以手动勾选"使用系统代理"或使用自定义代理。
+据社区反馈，部分版本的Telegram Desktop默认并没有勾选"使用系统代理"（新版默认设置可能已变化，以应用内为准）， 所以很多人觉得需要开全局才能用， 其实不然， 可以手动勾选"使用系统代理"或使用自定义代理。
 
 **步骤：**
 
@@ -27,15 +27,13 @@ Telegram Desktop默认并没有勾选"使用系统代理"， 所以很多人觉�
 
 **代理软件查看本地端口的方法：**
 
-- Clash for Windows：主界面->`General`->`Port`（默认是```7890```）
-- Clash.NET：主界面->右侧->`混合端口`（Mixe-Port）
+- Clash Verge Rev / mihomo party 等 Clash 系客户端：在软件的设置页查看`混合端口`（Mixed Port）或`SOCKS端口`（端口以软件内显示为准）
 - SS/SSD->右键状态栏SS/SSD图标->`服务器`->`编辑服务器`->`本地端口`（默认是```1080```）
 - SSR->右键状态栏SSR图标->`选项设置`->`本地端口`（默认是 ```1080```）
 - V2RayN：主界面->左下角->`SOCKS5`（或者`参数设置`->`本地监听端口`）（默认是```10808```）
-- Trojan-Qt5：打开Trojan-Qt5主界面->双击一个节点->`本地端口`（默认是```1080```）
 - Netch：打开Netch主界面->`设置`->`本地端口SOCKS5`（默认是```2801```）
 
-有可能你或你用的规则修改了代理软件的本地SOCKS5/HTTP端口， 具体以你的代理客户端为准。
+有可能你或你用的规则修改了代理软件的本地SOCKS5/HTTP端口， 具体以你的代理客户端为准。（Clash for Windows、ClashX、Clash.NET、Trojan-Qt5、V2RayX 等客户端已删库或停更，不再推荐使用。）
 
 ::: caution
 
@@ -45,13 +43,13 @@ Telegram Desktop默认并没有勾选"使用系统代理"， 所以很多人觉�
 
 ::: tip
 
-Windows，macOS，Linux系统的电脑都可以使用Telegram Desktop版本客户端。（macOS 上 Mac App Store 中的"Telegram Desktop"已更名为"Telegram Lite" ）
+Windows，macOS，Linux系统的电脑都可以使用Telegram Desktop版本客户端。（据社区反馈，Mac App Store 中的"Telegram Desktop"曾更名为"Telegram Lite"，目前是否仍上架以 App Store 为准）
 
 :::
 
 ## Telegram macOS
 
-Telegram macOS客户端不遵从系统代理，所以需要设置自定义代理，也可以用Surge/ClashX Pro开启"增强模式"
+Telegram macOS客户端不遵从系统代理，所以需要设置自定义代理，也可以用Surge/ClashX Pro开启"增强模式"（ClashX Pro 已停更，可改用 Clash Verge Rev 等客户端的 TUN 模式）
 
 （Surge/ClashX Pro 的"增强模式"就是针对这类不遵从系统代理的软件做的功能）
 
@@ -66,10 +64,8 @@ Telegram macOS客户端不遵从系统代理，所以需要设置自定义代理
 **代理软件查看本地端口的方法：**
 
 - Surge：点击状态栏Surge图标->显示主界面->`SOCKS5`（默认是```6153```）
-- Clash for Windows：主界面->`General`->`Port`（默认是```7890```）
-- ClashX：点击状态栏ClashX图标->`帮助`->`端口`->`Socks Port`（默认是```7891```）
+- Clash Verge Rev / mihomo party 等 Clash 系客户端：在软件的设置页查看`混合端口`（Mixed Port）或`SOCKS端口`（端口以软件内显示为准）
 - ShadowsocksX：点击状态栏ShadowsocksX图标->`高级设置`->`本地Socks5监听端口`（默认是```1086```）
-- V2RayX：点击状态栏V2RayX图标->`Configure`->`Local Socks5 Port`（默认是```1081```）
 - V2rayU：点击状态栏V2rayU图标->`偏好设置`->`Advance`->`本机 Sock 监听端口`（默认是```1080```）
 
 ::: warning

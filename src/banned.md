@@ -9,6 +9,12 @@ head:
 
 登录时候提示`This phone number is banned`（`此手机号码已被封禁`），说明此手机号已经被Telegram官方封禁了，不能登录也不能注销。
 
+::: note
+
+自2025年起，大多数违规账号会先被冻结而不是直接封禁，详情请参阅 [账号被冻结](./frozen.html) 。
+
+:::
+
 ::: details 界面截图
 
 ![tfa-banned.jpg](https://cdn.jsdelivr.net/gh/feijiqun/images/tfa/banned.jpg)
@@ -39,8 +45,8 @@ I'm trying to use my mobile phone number: +1 xxx xxx xxxx
 But Telegram says it's banned. Please help.
 I need this account. It's on my most used number.
 
-App version: 10.14.5 (49455)
-OS version: SDK 34
+App version: <你的Telegram版本号>
+OS version: <你的系统版本>
 Device Name: Android
 
 Thank you.
@@ -78,11 +84,11 @@ Thank you.
 
 ### 方法三
 
-打开Telegram官方Twitter：https://twitter.com/smstelegram
+打开Telegram官方X（原Twitter）账号：https://x.com/smstelegram
 
 私聊发送方法1或方法2邮件内容。
 
-不少群友说，这个方法挺奏效的，编辑一下添加上。
+据部分群友反馈，这个方法曾经奏效，但效果不确定。
 
 ### 备注
 

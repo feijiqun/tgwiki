@@ -7,8 +7,6 @@ head:
       content: Telegram找出管理员,Telegram查找群管理员,TG找出管理员,TG查找群管理员,电报找出管理员,电报查找群管理员,TGwiki,Telegram知识库
 ---
 
-# Telegram找出群管理员
-
 ## 通用方法
 
 - 方法1：对话消息中，成员后带有"创建者"或"管理员"或其他自定义头衔的都是管理员。
@@ -21,8 +19,7 @@ head:
 |  iOS| Telegram/Nicegram | 点`群头像`->向上滑动成员列表->点击左上角`搜索`->就会显示"联系人/机器人/管理员/成员"分类 |
 |Android  |Telegram/Telegram X  | 使用上面所说的通用方法 |
 |Android  |第三方客户端 Plus Messager | 方法1：点群头像->点击顶上"管理员"图标。方法2：点群头像->成员筛选->管理员(如果没有"成员筛选"，点右上角三点->显示「成员筛选」) |
-|Windows/macOS/Linux |Desktop | 点`群头像`->`成员列表`->成员后带有"★"都是管理员 |
-|Windows/macOS  |第三方客户端 Kotatogram  | `群组信息`->`管理员` |
+|Windows/macOS/Linux |Desktop | 点`群头像`->`成员列表`->成员后显示"所有者"、"管理员"或自定义头衔的都是管理员 |
 |Windows/macOS  | 第三方客户端 64Gram  | `群组右上角按钮`->`管理员` |
 |macOS  |Telegram | 使用上面所说的通用方法 |
 

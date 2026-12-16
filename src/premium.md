@@ -30,7 +30,7 @@ head:
 - 查看全部相似频道
 - 仅接收来自联系人和Premium用户的消息
 - 对话列表显示分组（文件夹）标签
-- 暂时体验 [Telegram Business](./business.html) 的全部功能
+- 免费使用 [Telegram Business](./business.html) 的全部功能
 
 ::: details 界面截图
 
@@ -58,6 +58,12 @@ head:
 - 媒体说明的字数限制：`1024`->`4096`
 
 ## 价格
+
+::: warning
+
+以下价格为历史采集数据，仅供参考，实际价格因地区和汇率变化可能不同，请以下单页面为准。
+
+:::
 
 ### AppStore
 

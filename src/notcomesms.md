@@ -12,6 +12,7 @@ head:
 1. 请检查您使用的是否是官方客户端，Telegram现在不支持使用第三方客户端注册（第三方客户端不给发短信验证码）。
 2. `+86`短信验证码的署名可能并非Telegram（不建议使用`+86`注册），而是Telegram使用的短信平台的名称。
 3. 请检查验证短信是否被手机识别为骚扰短信。
+4. 如果注册时提示需要开通Telegram Premium才能接收验证码，这是官方因部分国家/运营商短信成本较高而设置的限制，并非故障。
 
 **如果你是登录：**
 
@@ -20,8 +21,6 @@ head:
 
 ::: tip
 
-您可以尝试使用 [Telegram X](https://play.google.com/store/apps/details?id=org.thunderdog.challegram) 获取验证码。经测试，Telegram X的短息验证码获取率更高，速度更快！
-
-如果仍无法收到验证码，则可以考虑购买境外号码或使用 [接码平台](https://sms-activate.org/?ref=3073106) 注册。
+如果仍无法收到验证码，则可以考虑使用 [Fragment](./fragment.html) 匿名号码或正规的境外号码注册。
 
 :::

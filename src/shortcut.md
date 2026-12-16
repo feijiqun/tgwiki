@@ -9,6 +9,8 @@ head:
 
 Telegram桌面端（Telegram Desktop）支持丰富的快捷键，您可以通过快捷键迅速完成操作。
 
+以下为Windows/Linux的快捷键，macOS上请将`Ctrl`换成`Command`。
+
 ## 功能相关
 
 - 搜索：`Ctrl`+`F` / 搜索键 / 查找键
@@ -16,15 +18,15 @@ Telegram桌面端（Telegram Desktop）支持丰富的快捷键，您可以通�
 - 锁屏：`Ctrl`+`L`
 - 最小化：`Ctrl`+`M`
 - 关闭窗口：`Ctrl`+`W` / `Ctrl`+`F4`
-- 结束进程：`Crtl`+`Q`
+- 退出：`Ctrl`+`Q`
 
 ## 聊天文件夹及对话相关
 
 - 已保存的消息：`Ctrl`+`0`
 - 所有对话列表：`Ctrl`+`1`
-- 聊天文件夹1~6 ：`Ctrl`+`1`~`6`
+- 聊天文件夹1~6 ：`Ctrl`+`2`~`7`
 - 最后一个文件夹：`Ctrl`+`8`
-- 已归纳的对话：`Ctrl`+`9`
+- 已归档的对话：`Ctrl`+`9`
 - 已读此对话：`Ctrl`+`R`
 - 下一对话：`Ctrl`+`Tab` / `Ctrl`+`PageDown` / `Alt`+`下箭头`
 - 上一对话：`Ctrl`+`Shift`+`Tab` / `Ctrl`+`Backtab` / `Ctrl`+`PageUp` / `Alt`+`上箭头`
@@ -50,6 +52,6 @@ Telegram桌面端（Telegram Desktop）支持丰富的快捷键，您可以通�
 
 ::: tip
 
-注：默认快捷键列表可在 Telegram\tdata 目录下的 shortcuts-default.json 文件内查看，请勿修改此文件的内容。若您想自定义快捷键，请在同目录的 shortcuts-custom.json 文件内添加后重启客户端即可生效。
+注：新版Telegram Desktop可以在`设置`->`聊天设置`->`键盘快捷键`中直接修改快捷键，修改结果保存在 Telegram\tdata 目录下的 shortcuts-custom.json 文件中。默认快捷键列表可在同目录的 shortcuts-default.json 文件内查看，请勿修改此文件的内容。
 
 :::

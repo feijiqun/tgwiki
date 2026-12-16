@@ -1,6 +1,6 @@
 ---
 title: Business
-description: Telegram于10.9.1版本中推出了Telegram商业版（Telegram Business）。本文介绍了Telegram大商业版的专属功能，以及如何开通Telegram商业版。
+description: Telegram于10.9.1版本中推出了Telegram商业版（Telegram Business）。本文介绍了Telegram商业版的专属功能，以及如何开通Telegram商业版。
 head:
   - - meta
     - name: keywords
@@ -35,7 +35,7 @@ Telegram于`10.9.1`版本中推出了Telegram商业版（Telegram Business），
 
   ::: tip
 
-  您可以创建单独的对话链接，当其他用户点击链接向您私聊时，会在输入框中显示预设消息。您可以在设置中看的聊天链接的点击次数。
+  您可以创建单独的对话链接，当其他用户点击链接向您私聊时，会在输入框中显示预设消息。您可以在设置中看到聊天链接的点击次数。
 
   :::
 
@@ -47,7 +47,7 @@ Telegram于`10.9.1`版本中推出了Telegram商业版（Telegram Business），
 
 ## 开通方式
 
-截至Telegram For Android `v11.12.0`、Telegram Desktop `v5.15.3`，Telegram Premium用户可以暂时体验Telegram Business的全部功能。Telegram官方称会单独增加Telegram Business订阅，具体时间未知。
+目前Telegram Business的全部功能对Telegram Premium用户免费开放，无需额外付费。根据 [Telegram Business服务条款](https://telegram.org/tos/business) ，官方保留日后对Telegram Business单独收费的权利。
 
 ::: info
 

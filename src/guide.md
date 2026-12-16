@@ -23,11 +23,11 @@ Telegram（非正式简称TG、电报、纸飞机）是跨平台的即时通信�
 
 - 高度加密：使用独有的网络传输协议MTProto，无惧被黑客攻击。
 
-- 没有审查：不用担心被封号，除非执法调查单位能证明用户是恐怖分子。
+- 审查较少：私聊不会被主动扫描，但公开内容和被举报的内容会被审核；违法账号的IP和手机号可能依法提供给有关部门。
 
   ::: warning
 
-  自2024年10月起，Telegram开始大力审查被举报的频道/群组，并对违反用户协议的频道/群组（包括色情、暴力、版权问题等）进行限制，严重的会直接删除。
+  自2024年9月起，Telegram加强了对公开内容和被举报内容的审核，并对违反用户协议的频道/群组（包括色情、暴力、版权问题等）进行限制，严重的会直接删除。
 
   有关Telegram内容审查的详细信息请参阅 [此处](./moderation.html) 。
 
@@ -61,7 +61,7 @@ Telegram（非正式简称TG、电报、纸飞机）是跨平台的即时通信�
 
 ::: note
 
-自2024年10月起（Durov在法国被俘保释后），Telegram开始回复地方政府的法律请求，向其大量披露有关违法账号的手机号和IP地址。
+自2024年9月起（Durov在法国被捕获释后），Telegram更新了隐私政策，会根据有效的司法请求向各国有关部门提供违法用户的IP地址和手机号。
 
 你可以在 [此处](./transparency.html) 查看更多信息。
 
@@ -105,7 +105,7 @@ Telegram平台上的常见骗术请参阅 [此处](./scam.html) 。提前了解�
 | Telegram for iPhone and iPad |           iOS           | [App Store](https://apps.apple.com/us/app/telegram-messenger/id686449807) |
 |       Telegram Desktop       |   Windows/macOS/Linux   |          [官网下载](https://desktop.telegram.org/)           |
 |      Telegram for macOS      |          macOS          | [官网直装版](https://telegram.org/dl/macos) / [App Store](https://apps.apple.com/us/app/telegram/id747648890) |
-|         Telegram Web         |     *All platforms*     | [旧版（K）](https://telegram.org/dl/webk) / [新版（A）](https://telegram.org/dl/weba) |
+|         Telegram Web         |     *All platforms*     | [网页版 K](https://telegram.org/dl/webk) / [网页版 A](https://telegram.org/dl/weba) |
 |            TDLib             | *cross-platform client* | [官方介绍](https://telegram.org/blog/tdlib) / [GitHub](https://github.com/tdlib/td) |
 |          Telegram X          |         Android         | [官方频道](https://t.me/tgx_log) / [Google Play](https://play.google.com/store/apps/details?id=org.thunderdog.challegram) |
 
@@ -136,7 +136,7 @@ Telegram平台上的常见骗术请参阅 [此处](./scam.html) 。提前了解�
 
 ## 文档维护
 
-本文档在 [GitHub](https://dianbaosousuo.com/tgwiki) 上开源，所有人均可以协助维护。
+本文档在 [GitHub](https://github.com/feijiqun/tgwiki) 上开源，所有人均可以协助维护。
 
 **如何参与维护文档？**
 

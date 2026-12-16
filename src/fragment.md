@@ -1,6 +1,6 @@
 ---
 title: Fragment
-description: 由于运营成本需要，Telegram推出了大会员（Telegram Premium）。本文介绍了Telegram大会员的专属功能，以及Telegram大会员开通方法和价格。
+description: Fragment是基于TON区块链的平台，可以交易Telegram用户名、匿名号码，购买Telegram Premium和星币，以及提取频道收益。本文介绍了Fragment的功能和使用步骤。
 head:
   - - meta
     - name: keywords
@@ -11,7 +11,7 @@ Fragment是一个免费平台，通过TON（最初由Telegram开发的区块链�
 
 ::: important
 
-根据官方最新服务协议，用户使用Fragment前需要完成KYC（实名认证），KYC由第三方服务Sumsub提供。
+部分操作（如提现）可能需要完成KYC（实名认证），具体以Fragment页面提示为准。
 
 :::
 
@@ -19,7 +19,7 @@ Fragment是一个免费平台，通过TON（最初由Telegram开发的区块链�
 
 - 用户名拍卖
 
-  Telegram宣布推出了一项名为“用户名拍卖”的新功能，允许用户通过竞价的方式购买独特的用户名。用户也可以在Fragment上一拍卖掉形式出售自己的用户名。购买用户名后，可以在Telegram上同时使用多个用户名。
+  Telegram宣布推出了一项名为“用户名拍卖”的新功能，允许用户通过竞价的方式购买独特的用户名。用户也可以在Fragment上以拍卖形式出售自己的用户名。购买用户名后，可以在Telegram上同时使用多个用户名。
 
 - 匿名号码
 
@@ -37,7 +37,13 @@ Fragment是一个免费平台，通过TON（最初由Telegram开发的区块链�
 
 - 投放广告
   
-  广告商可以通过Fragment平台向Telegram频道投放广告，频道主将会获得广告收益的`50%`
+  广告商通过 [Telegram广告平台](https://ads.telegram.org/) 投放广告，频道主可获得广告收益的`50%`，并通过Fragment提取收益。
+
+  ::: info
+
+  有关频道创收，请参阅 [此处](./monetization.html) 。
+
+  :::
 
 - Telegram Stars
   
@@ -64,7 +70,7 @@ Fragment是一个免费平台，通过TON（最初由Telegram开发的区块链�
 :::
 
 1. 下载 [Tonkeeper](https://tonkeeper.com/) 钱包，并创建一个新地址。
-2. 购买TON代币，也可以用新地址接收代币。
+2. 购买Gram（原Toncoin，2026年6月更名）代币，也可以用新地址接收代币。
 3. 进入 [Fragment拍卖平台](https://fragment.com/) 。在网页的右上角点击连接Telegram账户。输入你的Telegram账户，你会在Telegram应用程序上收到一个验证消息，确定登录即可。
 4. 在Fragment的右上角点击连接TON账户，使用你的Tonkeeper程序扫描二维码，完成登录。
 5. 返回拍卖平台，选择您想购买的商品即可。

@@ -1,6 +1,6 @@
 ---
 title: 联系官方
-description: 本文列举了Telegram官方的联系方式，介绍了如何联系Telegram官方。您可以在这里找到Tele发官方的各种联系方式。
+description: 本文列举了Telegram官方的联系方式，介绍了如何联系Telegram官方。您可以在这里找到Telegram官方的各种联系方式。
 head:
   - - meta
     - name: keywords
@@ -14,8 +14,8 @@ head:
 - FAQ页面：[https://telegram.org/faq](https://telegram.org/faq)
 - API文档：[https://core.telegram.org](https://core.telegram.org)
 - 机器人支持：[@BotSupport](https://t.me/BotSupport)
-- 官方Twitter：[https://twitter.com/telegram](https://twitter.com/telegram)
-- 登陆问题，找Twitter：[https://twitter.com/smstelegram](https://twitter.com/smstelegram)
+- 官方X（原Twitter）：[https://x.com/telegram](https://x.com/telegram)
+- 登录问题，找X（原Twitter）：[https://x.com/smstelegram](https://x.com/smstelegram)
 - 登录常见问题：[https://telegra.ph/Common-Login-Problems-03-12](https://telegra.ph/Common-Login-Problems-03-12)
 
 ## 官方邮箱
@@ -35,7 +35,7 @@ head:
 - 安全问题：`security@telegram.org`
 - 滥用举报：`abuse@telegram.org`
 - 版权投诉（DMCA）：`dmca@telegram.org`
-- 儿童安全问题：`childabuse@telegram.org`
+- 儿童安全问题：`stopCA@telegram.org`
 - 新闻媒体联系：`press@telegram.org`
 
 ## 客户端反馈群
@@ -47,5 +47,5 @@ head:
 ## 其他
 
 - Telegram总部地址：Business Central Towers, Tower A, Office 1003/1004, P.O. Box 501919, Dubai, United Arab Emirates
-- Telegram支持志愿者计划：Telegram有一个“支持倡议”（Telegram Support Initiative），招募全球志愿者回答用户问题。[点击查看官方说明](https://tsf.telegram.org/)
+- Telegram支持志愿者计划：Telegram有一个志愿者支持计划（Telegram Support Force），招募全球志愿者回答用户问题。[点击查看官方说明](https://tsf.telegram.org/)
 

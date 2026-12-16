@@ -22,7 +22,7 @@ DC：Data Centers（数据中心），Telegram在世界各地部署有5个数据
 
 ## 如何知道自己账号属于哪个DC
 
-可以用机器人快速查询自己账号属于哪个DC： [@nmnmfunBot](https://t.me/nmnmfunBot) [@KinhRoBot](https://t.me/KinhRoBot) [@Sean_Bot](https://t.me/Sean_Bot) [@WooMaiBot](https://t.me/WooMaiBot)
+可以用机器人快速查询自己账号属于哪个DC： [@nmnmfunBot](https://t.me/nmnmfunBot) [@KinhRoBot](https://t.me/KinhRoBot) [@Sean_Bot](https://t.me/Sean_Bot) [@WooMaiBot](https://t.me/WooMaiBot)（第三方服务，可能失效）
 
 下面提供几个进阶方法。
 
@@ -74,4 +74,4 @@ DC：Data Centers（数据中心），Telegram在世界各地部署有5个数据
 
 ### DC3的消失
 
-细心的用户会发现，上面的图片中DC3没有用户。Telegram在2020年已将DC3用户全部迁移至DC1，同时DC3也不再接受任何新用户。有说法认为，DC3仅作为Telegram故障转移使用。
+细心的用户会发现，上面的图片中DC3没有用户。据社区说法，Telegram在2020年已将DC3用户迁移至DC1，DC3也不再接受新用户；也有说法认为，DC3仅作为Telegram故障转移使用。以上均无官方说明。

@@ -19,7 +19,7 @@ head:
 
 ### 账号异常，即将自动注销？
 
-Telegram官方不会主动联系你！Telegram不存在中文客服！只有手机号码是`+42777`的是官方通知！该消息很可能是盗号消息！请及时拉黑+举报！更多常见诈骗套路请看 [这里](./scam.html) 。
+Telegram官方不会主动联系你！Telegram不存在中文客服！只有名称为`Telegram`、带官方认证标志（号码`42777`）的账号发来的才是官方通知！该消息很可能是盗号消息！请及时拉黑+举报！更多常见诈骗套路请看 [这里](./scam.html) 。
 
 ### 如何为账号设置登录邮箱？
 
@@ -33,7 +33,7 @@ Telegram官方不会主动联系你！Telegram不存在中文客服！只有手�
 
 ### 无法发送私聊消息？
 
-Telegram给某人发送私聊消息时遇到如下提示： `Sorry, you can only send messages to mutual contacts at the momet.` 中文： `抱歉，目前您被限制无法主动发起私聊消息。`或`抱歉，您现在只能给双向联系人发送消息。` 详情参阅 [此处](./spam.html) 。
+Telegram给某人发送私聊消息时遇到如下提示： `Sorry, you can only send messages to mutual contacts at the moment.` 中文： `抱歉，目前您被限制无法主动发起私聊消息。`或`抱歉，您现在只能给双向联系人发送消息。` 详情参阅 [此处](./spam.html) 。
 
 ### 无法加群/频道？
 

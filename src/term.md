@@ -24,7 +24,7 @@ head:
 
    :::
 
-3. 可以使用机器人查看，比如：[@getidsbot](https://t.me/getidsbot) [@Sean_Bot](https://t.me/Sean_Bot) [@userinfobot](https://t.me/userinfobot)[ @username_to_id_bot](https://t.me/username_to_id_bot)
+2. 可以使用机器人查看，比如：[@getidsbot](https://t.me/getidsbot) [@Sean_Bot](https://t.me/Sean_Bot) [@userinfobot](https://t.me/userinfobot)[ @username_to_id_bot](https://t.me/username_to_id_bot)
 
     ::: details 操作演示
 
@@ -32,7 +32,7 @@ head:
 
     :::
 
-4. 使用第三方客户端查看。
+3. 使用第三方客户端查看。
 
    ::: info
 
@@ -96,7 +96,7 @@ Telegram有几种聊天方式：私聊、群组、频道、机器人
    * 点击对方的个人信息->发送消息，就可以直接发送私聊了，不需要添加联系人。
    * 如果提示"目前您只能给双向联系人发送消息"，那可能是你被官方限制了。前往 [此处](./spam.html) 查看解决方案。
    * 可以直接用别人的链接或搜索用户名发送私聊。
-   * [Telegram Premium](./premium.html) 用户可以限制接收私聊消息。[Telegram Business](./business.html) 用户可以设置聊天链接，当用户点击链接时输入框显示预设消息。
+   * [Telegram Premium](./premium.html) 用户可以限制接收私聊消息，或对非联系人的私聊设置星币收费（付费消息）。[Telegram Business](./business.html) 用户可以设置聊天链接，当用户点击链接时输入框显示预设消息。
 
    ::: info
 
@@ -140,7 +140,7 @@ Telegram有几种聊天方式：私聊、群组、频道、机器人
 
 2. 冻结
 
-   由于违反服务协议，账号被官方禁止使用，称为“冻结”。账号被冻结后会显示为`已注销账号`，并有一个雪花图标。冻结状态下不能进行任何操作，需申诉解封后才能继续使用Telegram。
+   由于违反服务协议，账号被官方禁止使用，称为“冻结”。据社区反馈，账号被冻结后在他人看来可能显示为`已注销账号`并带有雪花图标（可能已变化，以应用内为准）。冻结状态下不能进行任何操作，需申诉解封后才能继续使用Telegram。
 
    ::: note
 
